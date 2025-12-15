@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio Danu Prayoga</title>
+
+<!-- Bootstrap -->
+<link href="css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome (ICON IG & YOUTUBE) -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+body{
+  font-family:'Poppins',sans-serif;
+  background:#f9fafb;
+  color:#333;
+}
+html{scroll-behavior:smooth}
+
+/* NAVBAR */
+.navbar{
+  background:rgba(255,255,255,.85);
+  backdrop-filter:blur(8px);
+  padding:14px 0;
+  border:none;
+  transition:.4s;
+}
+.navbar.scrolled{
+  box-shadow:0 4px 20px rgba(0,0,0,.06);
+}
+.navbar a{color:#333!important;font-weight:500}
+
+/* ICON MENU */
+.nav-btn{
+  background:#111;
+  color:#fff!important;
+  padding:8px 16px;
+  border-radius:50%;
+  font-size:18px;
+  transition:.3s;
+}
+.nav-btn:hover{background:#333}
+
+/* DROPDOWN */
+.dropdown-menu{
+  border-radius:14px;
+  border:none;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+  opacity:0;
+  transform:translateY(12px);
+  display:block;
+  pointer-events:none;
+  transition:.35s ease;
+}
+.dropdown:hover .dropdown-menu{
+  opacity:1;
+  transform:translateY(0);
+  pointer-events:auto;
+}
+
+/* HEADER */
+.jumbotron{
+  margin-top:80px;
+  background:transparent;
+}
+.profile-img{
+  width:170px;
+  height:170px;
+  border-radius:50%;
+  object-fit:cover;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* SECTION */
+section{padding:70px 0}
+h2{font-weight:600;letter-spacing:1px}
+hr{width:60px;border:2px solid #ddd}
+
+/* HOBI */
+.hobi-img{
+  width:100%;
+  border-radius:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+  transition:.4s;
+}
+.hobi-img:hover{transform:translateY(-6px)}
+
+/* FORM */
+.form-control{border-radius:12px}
+
+/* PRIMARY BUTTON */
+.btn-primary{
+  background:#111;
+  border:none;
+  border-radius:30px;
+}
+.btn-primary:hover{background:#333}
+
+/* ================= SOCIAL BUTTON ================= */
+.btn-social{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  margin:5px;
+  border-radius:30px;
+  padding:10px 22px;
+  font-weight:500;
+  color:#fff;
+  transition:.35s ease;
+  position:relative;
+  overflow:hidden;
+  box-shadow:0 8px 20px rgba(0,0,0,.15);
+  text-decoration:none;
+}
+
+/* INSTAGRAM */
+.btn-instagram{
+  background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af);
+}
+
+/* YOUTUBE */
+.btn-youtube{
+  background:#ff0000;
+}
+
+/* HOVER */
+.btn-social:hover{
+  transform:translateY(-4px);
+  box-shadow:0 14px 30px rgba(0,0,0,.25);
+}
+.btn-social i{
+  transition:.3s ease;
+}
+.btn-social:hover i{
+  transform:translateX(4px);
+}
+
+/* CLICK EFFECT */
+.btn-social:active{
+  transform:scale(.96);
+}
+.btn-social::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:rgba(255,255,255,.25);
+  opacity:0;
+  transition:.25s;
+}
+.btn-social:active::after{opacity:1}
+
+/* FOOTER */
+footer{
+  background:#fff;
+  padding:30px 0;
+  box-shadow:0 -4px 20px rgba(0,0,0,.04);
+}
+
+/* FADE */
+.fade-section{
+  opacity:0;
+  transform:translateY(25px);
+  transition:.8s;
+}
+.fade-section.show{
+  opacity:1;
+  transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-default navbar-fixed-top">
+<div class="container">
+<ul class="nav navbar-nav navbar-right">
+<li class="dropdown">
+<a href="#" class="nav-btn">☰</a>
+<ul class="dropdown-menu">
+<li><a href="#about">About</a></li>
+<li><a href="#hobi">Hobi</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</nav>
+
+<!-- HEADER -->
+<div class="jumbotron text-center fade-section">
+<img src="yoga1.jpeg" class="profile-img">
+<h1>Danu Prayoga</h1>
+<p>Sistem Informasi | Mahasiswa</p>
+</div>
+
+<section id="about" class="fade-section">
+<div class="container text-center">
+<h2>About</h2><hr>
+<p>Mahasiswa Sistem Informasi yang suka ngoding, ngopi, dan belajar hal baru.</p>
+</div>
+</section>
+
+<section id="hobi" class="fade-section">
+<div class="container text-center">
+<h2>Hobi</h2><hr>
+<div class="row">
+<div class="col-sm-4"><img src="yoga2.jpeg" class="hobi-img"><h4>Futsal</h4></div>
+<div class="col-sm-4"><img src="yoga3.jpeg" class="hobi-img"><h4>Ndaki</h4></div>
+<div class="col-sm-4"><img src="yoga4.jpeg" class="hobi-img"><h4>Ngopi</h4></div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="fade-section">
+<div class="container text-center">
+<h2>Contact</h2><hr>
+<input class="form-control" placeholder="Nama"><br>
+<input class="form-control" placeholder="Nomor Telepon"><br>
+<textarea class="form-control" rows="4" placeholder="Pesan"></textarea><br>
+<button class="btn btn-primary btn-block">Kirim</button>
+</div>
+</section>
+
+<footer class="fade-section">
+<div class="container text-center">
+<p>&copy; Visca Barca ❤️💙 Danu Prayoga</p>
+
+<a href="https://www.instagram.com/yogwoi?igsh=MThjc3BnOWhvbWVtOA=="
+   target="_blank"
+   class="btn-social btn-instagram">
+<i class="fab fa-instagram"></i> Instagram
+</a>
+
+<a href="https://youtu.be/eqgTOk8OpKM?si=XIxqt0dRZBFSW2qL"
+   target="_blank"
+   class="btn-social btn-youtube">
+<i class="fab fa-youtube"></i> YouTube
+</a>
+</div>
+</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<script>
+function checkFade(){
+  document.querySelectorAll('.fade-section').forEach(el=>{
+    if(el.getBoundingClientRect().top < window.innerHeight-50){
+      el.classList.add('show');
+    }
+  });
+}
+window.addEventListener('scroll',checkFade);
+window.addEventListener('load',checkFade);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,212 @@
+body{
+  font-family:'Poppins',sans-serif;
+  background:#f9fafb;
+  color:#333;
+}
+html{scroll-behavior:smooth}
+
+/* ================= NAVBAR ================= */
+.navbar{
+  background:rgba(255,255,255,.85);
+  backdrop-filter:blur(8px);
+  padding:14px 0;
+  border:none;
+  transition:.4s;
+}
+.navbar.scrolled{
+  box-shadow:0 4px 20px rgba(0,0,0,.06);
+}
+.navbar a{color:#333!important;font-weight:500}
+
+/* ICON MENU */
+.nav-btn{
+  background:#111;
+  color:#fff!important;
+  padding:8px 16px;
+  border-radius:50%;
+  font-size:18px;
+  transition:.3s;
+}
+.nav-btn:hover{background:#333}
+
+/* DROPDOWN SMOOTH */
+.dropdown-menu{
+  border-radius:14px;
+  border:none;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+  opacity:0;
+  transform:translateY(12px);
+  display:block;
+  pointer-events:none;
+  transition:.35s ease;
+}
+.dropdown:hover .dropdown-menu{
+  opacity:1;
+  transform:translateY(0);
+  pointer-events:auto;
+}
+.dropdown-menu>li>a{
+  padding:12px 22px;
+  font-weight:500;
+}
+
+/* ================= HEADER ================= */
+.jumbotron{
+  margin-top:80px;
+  background:transparent;
+}
+.profile-img{
+  width:170px;height:170px;
+  border-radius:50%;
+  object-fit:cover;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* ================= SECTION ================= */
+section{padding:70px 0}
+h2{font-weight:600;letter-spacing:1px}
+hr{width:60px;border:2px solid #ddd}
+
+/* ================= HOBI ================= */
+.hobi-img{
+  width:100%;
+  border-radius:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+  transition:.4s;
+}
+.hobi-img:hover{transform:translateY(-6px)}
+
+/* ================= FORM ================= */
+.form-control{
+  border-radius:12px;
+}
+
+/* ================= BUTTON UMUM ================= */
+.btn-primary{
+  background:#111;
+  border:none;
+  border-radius:30px;
+}
+.btn-primary:hover{background:#333}
+
+/* ================= SOCIAL BUTTON ================= */
+.btn-social{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  border-radius:30px;
+  padding:10px 20px;
+  font-weight:500;
+  color:#fff;
+  transition:.35s ease;
+  position:relative;
+  overflow:hidden;
+}
+
+/* INSTAGRAM */
+.btn-instagram{
+  background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af);
+}
+.btn-instagram:hover{
+  filter:brightness(1.05);
+}
+
+/* YOUTUBE */
+.btn-youtube{
+  background:#ff0000;
+}
+.btn-youtube:hover{
+  background:#cc0000;
+}
+
+/* ===== CLICK EFFECT (MODERN & CLEAN) ===== */
+.btn-social:active{
+  transform:scale(0.96);
+  box-shadow:0 6px 14px rgba(0,0,0,.25);
+}
+.btn-social::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:rgba(255,255,255,.25);
+  opacity:0;
+  transition:.25s ease;
+}
+.btn-social:active::after{
+  opacity:1;
+}
+.btn-social:active i{
+  transform:scale(0.9);
+}
+.btn-social:focus{outline:none}
+
+/* ================= FOOTER ================= */
+footer{
+  background:#fff;
+  padding:30px 0;
+  box-shadow:0 -4px 20px rgba(0,0,0,.04);
+}
+
+/* ================= FADE ANIMATION ================= */
+.fade-section{
+  opacity:0;
+  transform:translateY(25px);
+  transition:.8s;
+}
+.fade-section.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* ================= BACK TO TOP ================= */
+#topBtn{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  background:#111;
+  color:#fff;
+  padding:10px 14px;
+  border-radius:50%;
+  display:none;
+  cursor:pointer;
+}
+
+/* ================= DARK MODE ================= */
+body.dark{
+  background:#0f172a;
+  color:#e5e7eb;
+}
+body.dark .navbar{
+  background:rgba(15,23,42,.85);
+}
+body.dark h1,
+body.dark h2,
+body.dark h4{color:#f8fafc}
+body.dark p{color:#cbd5f5}
+body.dark hr{border-color:#334155}
+body.dark .form-control{
+  background:#020617;
+  border-color:#334155;
+  color:#e5e7eb;
+}
+body.dark .btn-primary{
+  background:#f8fafc;
+  color:#020617;
+}
+body.dark .dropdown-menu{
+  background:#020617;
+}
+body.dark .dropdown-menu>li>a{
+  color:#e5e7eb;
+}
+body.dark .dropdown-menu>li>a:hover{
+  background:#1e293b;
+}
+body.dark .nav-btn{
+  background:#f8fafc;
+  color:#020617!important;
+}
+body.dark footer{
+  background:transparent;
+  box-shadow:none;
+}
